@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#fce4e4">
+
+    <link rel="icon" type="image/svg+xml" href="flower.png">
+    <link rel="icon" href="flower.svg" type="image/svg+xml">
+    <link rel="icon" href="flower-32x32.png" sizes="32x32" type="image/png">
+    <link rel="alternate icon" href="flower.ico">
+
+    <title>FlowHour</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrapper">
+
+    <header class="top-header">
+        <div class="logo">FlowHour</div>
+
+        <nav class="top-nav">
+            <a href="#delivery">Доставка</a>
+            <a href="#contacts">Контакты</a>
+            <a href="#guarantees">Гарантии</a>
+            <a href="#payment">Оплата</a>
+            <a href="#about">О нас</a>
+            <a href="#login" class="login-btn">
+                <span class="icon">🖥️</span> Войти
+            </a>
+        </nav>
+
+        <details class="mobile-menu">
+            <summary>☰ Меню</summary>
+            <nav>
+                <a href="#delivery">Доставка</a>
+                <a href="#contacts">Контакты</a>
+                <a href="#guarantees">Гарантии</a>
+                <a href="#payment">Оплата</a>
+                <a href="#about">О нас</a>
+                <a href="#login">Войти</a>
+            </nav>
+        </details>
+    </header>
+
+    <div class="action-bar">
+        <a href="#home" class="home-btn" style="text-decoration:none;">
+            <span class="icon">🏠</span> На главную
+        </a>
+
+        <div class="search-box">
+            <input type="search" placeholder="Поиск букетов..." aria-label="Поиск букетов">
+            <button type="button" aria-label="Найти">🔍</button>
+        </div>
+
+        <div class="info-block">
+            <span class="icon">📍</span>
+            <div>
+                Город доставки
+                <strong>Санкт-Петербург</strong>
+            </div>
+        </div>
+
+        <div class="info-block">
+            <div>
+                Связаться с нами
+                <strong>8-567-321-9543</strong>
+            </div>
+        </div>
+
+        <a href="#cart" class="cart-link">🛒 Корзина</a>
+    </div>
+
+    <section class="page" id="page-home" data-title="FlowHour - Доставка цветов">
+        <div class="main-container">
+
+            <aside class="sidebar">
+                <details class="categories" open>
+                    <summary>Категории цветов</summary>
+
+                    <div class="sidebar-content">
+                        <h2>Букеты цветов</h2>
+                        <ul>
+                            <li>Букеты из роз</li>
+                            <li>Гортензии</li>
+                            <li>Тюльпаны</li>
+                            <li>Пионы</li>
+                            <li>Хризантемы</li>
+                            <li>Альстромерии</li>
+                            <li>Герберы</li>
+                            <li>Лилии</li>
+                            <li>Эустомы</li>
+                            <li>Розы премиум</li>
+                            <li>Кустовые розы</li>
+                            <li>Подсолнухи</li>
+                            <li>Орхидеи</li>
+                        </ul>
+
+                        <h3>Композиции</h3>
+                        <ul>
+                            <li>Авторские букеты</li>
+                            <li>Цветы в коробках</li>
+                            <li>Цветы в корзинах</li>
+                        </ul>
+
+                        <h3>Сухоцветы</h3>
+                        <ul>
+                            <li>Гипсофилы</li>
+                            <li>Лаванды</li>
+                            <li>Эвкалипты</li>
+                            <li>Хлопок</li>
+                            <li>Камыш</li>
+                        </ul>
+
+                        <h3>Домашние растения</h3>
+                        <ul>
+                            <li>Папоротники</li>
+                            <li>Фикусы</li>
+                            <li>Алоэ</li>
+                            <li>Азалии</li>
+                            <li>Плющ</li>
+                        </ul>
+                    </div>
+                </details>
+            </aside>
+
+            <main class="product-grid">
+                <div class="product-card" data-product-id="1">
+                    <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfj-6UepJdhzVdHUGme6KpNAf8cX_ETDN7cyCfKJRhRzjnCr3U" alt="Букет из 9 белых пионов">
+                    <div class="product-title">Букет из 9 белых пионов</div>
+                    <div class="product-price">8 435 ₽</div>
+                </div>
+
+                <div class="product-card" data-product-id="2">
+                    <img src="https://i.pinimg.com/474x/67/f4/0d/67f40db42b95969c9a34ae72450d062d.jpg" alt="Букет из 15 белых роз">
+                    <div class="product-title">Букет из 15 белых роз</div>
+                    <div class="product-price">5 300 ₽</div>
+                </div>
+
+                <div class="product-card" data-product-id="3">
+                    <img src="https://nflo.ru/upload/iblock/bd6/9fonlbeehtt9ga54ytmmxf5dsrr5dx4h.webp" alt="Букет из 15 тюльпанов">
+                    <div class="product-title">Букет из 15 тюльпанов</div>
+                    <div class="product-price">2 500 ₽</div>
+                </div>
+
+                <div class="product-card" data-product-id="4">
+                    <img src="https://magicalflower.ru/image/cache/catalog/28.04/3333/28.04.21_1044-700x700.webp" alt="Букет из 9 гербер">
+                    <div class="product-title">Букет из 9 гербер</div>
+                    <div class="product-price">3 200 ₽</div>
+                </div>
+
+                <div class="product-card" data-product-id="5">
+                    <img src="https://lillepidu.ee/wp-content/uploads/2016/10/Kimp-Punaste-roosidega2.jpg" alt="Букет из 15 красных роз">
+                    <div class="product-title">Букет из 15 красных роз</div>
+                    <div class="product-price">4 700 ₽</div>
+                </div>
+
+                <div class="product-card" data-product-id="6">
+                    <img src="https://avatars.mds.yandex.net/get-mpic/4343059/2a00000191dc15db413ba7eb139c60bb4cdf/orig" alt="Букет из 11 эустом">
+                    <div class="product-title">Букет из 11 эустом</div>
+                    <div class="product-price">5 000 ₽</div>
+                </div>
+
+                <div class="product-card" data-product-id="7">
+                    <img src="https://azalianow.ru/images/15941f99-c4d3-40ac-9586-6e7ed7c42516_small.webp" alt="Букет из 7 нарциссов">
+                    <div class="product-title">Букет из 7 нарциссов</div>
+                    <div class="product-price">1 800 ₽</div>
+                </div>
+
+                <div class="product-card" data-product-id="8">
+                    <img src="https://spb.magicalflower.ru/image/cache/catalog/28.04/6666/28.04.21_1418-1000x1000.webp" alt="Букет из 9 гортензий">
+                    <div class="product-title">Букет из 9 гортензий</div>
+                    <div class="product-price">3 900 ₽</div>
+                </div>
+
+                <div class="product-card" data-product-id="9">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSisQ24h3jYxBkk_4s4F7-LzjC99KffyVNcfoS27h3H2wlMJs9cFZ3Zy1J0&s=10" alt="Букет из 9 фрезий с зеленью">
+                    <div class="product-title">Букет из 9 фрезий с зеленью</div>
+                    <div class="product-price">2 500 ₽</div>
+                </div>
+            </main>
+        </div>
+    </section>
+
+    <section class="page" id="page-cart" data-title="FlowHour - Корзина">
+        <div class="cart-container">
+            <h1 class="cart-title">Корзина</h1>
+
+            <div class="cart-empty" id="cart-empty" style="display:none;">Ваша корзина пуста</div>
+
+            <div class="cart-table" id="cart-table"></div>
+
+            <div class="cart-bottom">
+                <div class="total-price-text">
+                    Стоимость товаров <span class="total-price-value">0 ₽</span>
+                </div>
+                <a href="#checkout" class="checkout-btn" style="display:inline-block; text-decoration:none;">Перейти к оформлению</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="page" id="page-contacts" data-title="FlowHour - Контактная информация">
+        <main class="contact-container">
+            <h1 class="page-title">Контактная информация</h1>
+
+            <div class="contact-section">
+                <div class="section-header">
+                    <h2>Обратная связь</h2>
+                    <svg class="section-icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                    </svg>
+                </div>
+                <p class="section-text">Задайте вопрос, направьте пожелание или оставьте отзыв.</p>
+                <a href="#" class="green-link">Написать сообщение</a>
+            </div>
+
+            <div class="contact-section">
+                <div class="section-header">
+                    <h2>Клиентская поддержка</h2>
+                    <svg class="section-icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <circle cx="12" cy="10" r="3"></circle>
+                        <path d="M6.168 18.849A4 4 0 0 1 10 16h4a4 4 0 0 1 3.834 2.855"></path>
+                    </svg>
+                </div>
+                <p class="section-text">Принимаем звонки круглосуточно без выходных.</p>
+                <a href="tel:+87903004311" class="phone-number">8 790 300-43-11</a>
+            </div>
+
+            <div class="contact-section">
+                <div class="section-header">
+                    <h2>Адреса магазинов</h2>
+                    <svg class="section-icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                        <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                    </svg>
+                </div>
+                <p class="section-text">Перед поездкой в магазин уточните его адрес.</p>
+                <a href="#" class="green-link">Смотреть адреса</a>
+            </div>
+
+            <div class="contact-section">
+                <div class="section-header">
+                    <h2>Режим работы операторов</h2>
+                    <svg class="section-icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                </div>
+                <div class="schedule-text">
+                    Пн-Пт 08:00 до 22:00 по Москве<br>
+                    Сб-Вс 09:00 до 22:00 по Москве
+                </div>
+            </div>
+        </main>
+    </section>
+
+    <section class="page" id="page-about" data-title="FlowHour - О компании">
+        <main class="about-container">
+            <h1 class="page-title">О компании</h1>
+
+            <div class="about-top">
+                <img class="about-image" src="https://thumbs.dreamstime.com/b/none-305021182.jpg" alt="Цветочное поле">
+
+                <div class="about-text-right">
+                    <p>В современном мире с его стремительным ритмом жизни и огромным потоком информации поиск идеального способа выразить свои чувства становится настоящей задачей.</p>
+                    <p>Желание удивить близких, признаться в любви или просто без повода поднять настроение требует не только времени, но и безупречного вкуса.</p>
+                    <p>Особенно это характерно для сферы флористики, где важна каждая деталь, а эмоции измеряются свежестью лепестков.</p>
+                    <p>Наша миссия — дарить радость через безупречную эстетику и надежность. Мы отбираем лучшие сорта цветов, создаем уникальные композиции и доставляем их точно в срок, чтобы ваши чувства были услышаны.</p>
+                    <p>Мы работаем с частными клиентами и с бизнесом. Для компаний мы готовим корпоративные поздравления, оформляем мероприятия, свадьбы и фотозоны. Для розничных покупателей у нас есть готовые букеты и возможность собрать индивидуальную композицию под заказ. Если вы не уверены в выборе, наши консультанты помогут определиться с цветами, оттенками и бюджетом.</p>
+                    <p>В FlowHour мы считаем, что хороший сервис — это не только красивый букет. Это внимательное отношение, честные сроки, прозрачные цены и готовность помочь. Мы не обещаем невозможного, но делаем всё, чтобы каждый заказ был выполнен качественно и в срок.</p>
+                    <p>Если хотите, мы можем стать вашим постоянным флористом: напоминать о важных датах, предлагать сезонные композиции и помогать выбирать подарки. Просто напишите нам — и мы обо всём позаботимся.</p>
+                </div>
+            </div>
+
+            <div class="about-bottom"></div>
+        </main>
+    </section>
+
+    <section class="page" id="page-register" data-title="FlowHour - Регистрация">
+        <div class="main-content">
+            <div class="auth-form-side">
+                <div class="auth-tabs">
+                    <div class="tab" style="cursor:pointer" onclick="location.hash='login'">Вход</div>
+                    <div class="tab active">Регистрация</div>
+                </div>
+
+                <form class="auth-form" action="#" method="POST">
+                    <div class="form-group">
+                        <label for="reg-email">Почта</label>
+                        <input type="email" id="reg-email" name="email" autocomplete="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reg-login">Логин</label>
+                        <input type="text" id="reg-login" name="login" autocomplete="username" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reg-password">Пароль</label>
+                        <input type="password" id="reg-password" name="password" autocomplete="new-password" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reg-password-confirm">Повторите пароль</label>
+                        <input type="password" id="reg-password-confirm" name="password-confirm" autocomplete="new-password" required>
+                    </div>
+
+                    <label class="checkbox-group" for="reg-agreement">
+                        <input type="checkbox" name="agreement" id="reg-agreement" required>
+                        <span>Я согласен на обработку персональных данных</span>
+                    </label>
+
+                    <button type="submit" class="submit-btn">Зарегистрироваться</button>
+                </form>
+            </div>
+
+            <div class="auth-image-side"></div>
+        </div>
+    </section>
+
+    <section class="page" id="page-login" data-title="FlowHour - Вход">
+        <div class="main-content">
+            <div class="auth-form-side">
+                <div class="auth-tabs">
+                    <div class="tab active">Вход</div>
+                    <div class="tab" style="cursor:pointer" onclick="location.hash='register'">Регистрация</div>
+                </div>
+
+                <form class="auth-form" action="#" method="POST">
+                    <div class="form-group">
+                        <label for="login-email">Почта</label>
+                        <input type="email" id="login-email" name="email" autocomplete="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="login-password">Пароль</label>
+                        <input type="password" id="login-password" name="password" autocomplete="current-password" required>
+                    </div>
+
+                    <label class="checkbox-group" for="login-remember">
+                        <input type="checkbox" name="remember" id="login-remember">
+                        <span>Запомнить меня</span>
+                    </label>
+
+                    <label class="checkbox-group" for="login-agreement">
+                        <input type="checkbox" name="agreement" id="login-agreement" required>
+                        <span>Я согласен на обработку персональных данных</span>
+                    </label>
+
+                    <button type="submit" class="submit-btn">Войти</button>
+                </form>
+            </div>
+
+            <div class="auth-image-side"></div>
+        </div>
+    </section>
+
+    <section class="page" id="page-guarantees" data-title="FlowHour - Наши гарантии">
+        <div class="main-content">
+            <div class="content-container">
+                <h1>Наши гарантии</h1>
+
+                <p>Гарантия качества. Получатель в праве отказаться от доставленного букета, если товар является некачественным. В таком случае, получатель может попросить замену букета, либо потребовать возврат денежных средств заказчику.</p>
+                <p>Конфиденциальность. Если Вы хотите оставаться для получателя анонимным, мы ни при каких условиях не придадим огласке Ваши данные.</p>
+                <p>Низкие цены. Мы работаем напрямую с крупными поставщиками во всех городах присутствия и можем предложить цены ниже, чем в большинстве розничных магазинов.</p>
+                <p>Скорость доставки. Среднее время доставки букетов в любой город присутствия - два часа.</p>
+
+                <h2>Надежность работы с нами</h2>
+                <p>Все платежи на сайте проходят через защищенные соединения банков (протокол https), поэтому Вы можете быть уверены в безопасности ввода Ваших данных.</p>
+                <p>Оплата принимается через интернет-эквайринг крупнейших банков России, что уже означает, что компания прошла жесткую проверку на надежность.</p>
+                <p>Наша компания является юридическим лицом, реквизиты организации обособлены и находятся в контактах.</p>
+                <p>Мы дорожим своей репутацией и оперативно реагируем на все отзывы и пожелания, оставленные клиентами, постоянно улучшая наш сервис. Все отзывы о нашей работе Вы можете найти в соответствующем разделе сайта и в официальной группе Вконтакте.</p>
+
+                <h2>Наши награды.</h2>
+                <p>За качественное обслуживание клиентов наш цветочный магазин два года подряд отмечается грамотой Торгово-промышленной палаты и золотой медалью международного конкурса «Лучшие товары и услуги — ПГММА». Все награды и благодарности вы можете посмотреть в соответствующем разделе.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="page" id="page-payment" data-title="FlowHour - Оплата">
+        <div class="main-container">
+            <div class="payment-content">
+                <h1 class="payment-title">Оплата</h1>
+                <p class="payment-subtitle">Вы можете оплатить ваш заказ одним из следующих способов</p>
+
+                <div class="payment-section">
+                    <h3 class="payment-section-title">1. Банковскими картами</h3>
+                    <div class="payment-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Google_Pay_Logo.svg/3840px-Google_Pay_Logo.svg.png" alt="Google Pay" class="payment-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Apple_Pay_logo.svg/3840px-Apple_Pay_logo.svg.png" alt="Apple Pay" class="payment-logo">
+                        <img src="https://sun9-37.vkuserphoto.ru/s/v1/ig2/r9jHqnfQPuRmPjRlVpNGpX0GRKXpPNj0WqXNhjnk06qrn630IaC0i93Thc7BvaKRSt-DnU88ha7Y3MoWv_2rdYZr.jpg?quality=95&as=32x28,48x43,72x64,108x96,160x142,240x214,360x321,480x427,540x481,640x570,720x641,739x658&from=bu&cs=640x0" alt="Сбер" class="payment-logo">
+                        <img src="https://i.pinimg.com/originals/02/2a/f7/022af77b272f2e002e4c75ff8502e04d.jpg?nii=t" alt="Visa" class="payment-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/MasterCard_Logo.svg/960px-MasterCard_Logo.svg.png" alt="Mastercard" class="payment-logo">
+                    </div>
+                </div>
+
+                <div class="payment-section">
+                    <h3 class="payment-section-title">2. Другие способы оплаты</h3>
+                    <div class="payment-card2">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/PayPal_logo.svg/1280px-PayPal_logo.svg.png" alt="PayPal" class="payment-logo-large">
+                        <img src="https://arh-fasad.ru/images/ex/halvaba.png" alt="Халва" class="payment-logo-large">
+                    </div>
+                </div>
+
+                <div class="payment-section">
+                    <h3 class="payment-section-title">3. Наличными при получении</h3>
+                    <div class="payment-card courier-card">
+                        <img src="https://static.vecteezy.com/system/resources/previews/005/851/193/original/delivery-boy-concepts-vector.jpg" alt="Курьер" class="courier-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="page" id="page-delivery" data-title="FlowHour - Условия доставки">
+        <div class="main-container">
+            <div class="delivery-content">
+                <h1 class="delivery-title">Условия доставки в Санкт-петербурге</h1>
+
+                <p class="delivery-text">Мы доставляем цветы в 145 городов России</p>
+
+                <p class="delivery-text">Доставка по Санкт-петербурге осуществляется круглосуточно при<br>оплате букета до 18:00.</p>
+
+                <p class="delivery-text">Стоимость доставки в Санкт-Петербурге – 440 ₽</p>
+
+                <p class="delivery-text">Стоимость доставки с 21:00 до 9:00 – 600 ₽</p>
+
+                <p class="delivery-text">Доставка по отдаленным районам тарифицируется согласно<br>тарифам Яндекс Доставки в момент доставки.</p>
+
+                <p class="delivery-text">Обращаем Ваше внимание, доставки на точное время принимаются<br>только по согласованию с менеджером, в иных случаях возможен<br>интервал времени 1-2 часа от указанного при оформлении заказа.</p>
+
+                <p class="delivery-text">Если вы оформляете заказ в нерабочее время на утро, заказ может<br>быть доставлен через несколько часов после открытия салона.</p>
+
+                <p class="delivery-text" style="margin-top: 40px;">Стоимость доставки в другие регионы можно уточнить<br>по телефону:<br>8 (567) 321-95-43</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="page" id="page-product" data-title="FlowHour - Букет из 9 белых пионов">
+        <main class="product-detail">
+            <div class="product-image-col">
+                <img id="product-image" src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfj-6UepJdhzVdHUGme6KpNAf8cX_ETDN7cyCfKJRhRzjnCr3U" alt="Букет из 9 белых пионов">
+                <p class="disclaimer">На фото представлен возможный вариант сборки. Мы соберем букет максимально похожий с использованием сезонных цветов и сохранением стиля композиции. Букет получится уникальным и неповторимым, как и его получатель.</p>
+            </div>
+
+            <div class="product-info-col">
+                <h1 class="product-title" id="product-title">Букет из 9 белых пионов</h1>
+                <div class="product-price" id="product-price">8 435 ₽</div>
+
+                <div class="action-row">
+                    <div class="quantity-selector">
+                        <button type="button">−</button>
+                        <input type="text" value="1" readonly>
+                        <button type="button">+</button>
+                    </div>
+                    <button class="heart-btn" aria-label="В избранное">
+                        <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                    </button>
+                </div>
+
+                <button class="add-to-cart-btn" id="add-to-cart-btn" type="button">В корзину</button>
+
+                <div class="composition">
+                    <strong>Состав:</strong>
+                    <ul id="product-composition">
+                        <li>Пионы - 9 шт</li>
+                        <li>Лента</li>
+                        <li>Дизайнерское оформление</li>
+                    </ul>
+                </div>
+            </div>
+        </main>
+
+        <section class="similar-products">
+            <h2 class="similar-title">Похожие товары</h2>
+            <div class="product-grid" id="similar-grid"></div>
+        </section>
+    </section>
+
+    <section class="page" id="page-checkout" data-title="FlowHour - Оформление заказа">
+        <main class="checkout-container">
+            <h1 class="checkout-title">Оформление заказа</h1>
+
+            <h2 class="checkout-subtitle">Получатель</h2>
+
+            <form class="checkout-form">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="co-city">Город</label>
+                        <input type="text" id="co-city" name="city">
+                    </div>
+                    <div class="form-group">
+                        <label for="co-address">Адрес</label>
+                        <input type="text" id="co-address" name="address">
+                    </div>
+                    <div class="form-group">
+                        <label for="co-date">Дата доставки</label>
+                        <input type="text" id="co-date" name="date">
+                    </div>
+                    <div class="form-group">
+                        <label for="co-name">Имя</label>
+                        <input type="text" id="co-name" name="name">
+                    </div>
+                    <div class="form-group">
+                        <label for="co-time">Время доставки</label>
+                        <input type="text" id="co-time" name="time">
+                    </div>
+                    <div class="form-group">
+                        <label for="co-phone">Телефон</label>
+                        <input type="text" id="co-phone" name="phone">
+                    </div>
+                </div>
+
+                <div class="checkbox-row">
+                    <label class="checkbox-group">
+                        <input type="checkbox" name="anonymous">
+                        <span>Анонимная доставка</span>
+                    </label>
+                    <label class="checkbox-group">
+                        <input type="checkbox" name="call">
+                        <span>Звонок получателю перед выездом</span>
+                    </label>
+                </div>
+
+                <div class="checkbox-row full-width">
+                    <label class="checkbox-group">
+                        <input type="checkbox" name="leave_with_neighbors">
+                        <span>При отсутствии получателя оставить родственникам, соседям, коллегам</span>
+                    </label>
+                </div>
+
+                <div class="checkout-footer">
+                    <div class="total-section">
+                        <span class="total-label">Сумма к оплате</span>
+                        <span class="total-price" id="checkout-total">0 ₽</span>
+                    </div>
+
+                    <div class="payment-section">
+                        <label for="payment-method" class="payment-label">Способ оплаты</label>
+                        <select id="payment-method" name="payment-method" class="payment-select">
+                            <option value="card">Банковские карты</option>
+                            <option value="cash">Наличные</option>
+                            <option value="dryg">Другие способы оплаты</option>
+                        </select>
+                    </div>
+                </div>
+            </form>
+        </main>
+    </section>
+
+    <section class="page" id="page-profile" data-title="FlowHour - Мои данные">
+        <main class="profile-container">
+            <h1 class="profile-title">Мои данные</h1>
+            <h2 class="profile-subtitle">Настройки профиля</h2>
+
+            <div class="avatar-section">
+                <div class="avatar-circle">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                        <circle cx="12" cy="13" r="4"></circle>
+                    </svg>
+                </div>
+                <span class="avatar-text">Ваше фото</span>
+            </div>
+
+            <form class="profile-form">
+                <div class="profile-grid">
+                    <div class="form-group">
+                        <label for="pr-phone">Телефон</label>
+                        <input type="text" id="pr-phone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="pr-name">Имя</label>
+                        <input type="text" id="pr-name" name="name">
+                    </div>
+                    <div class="form-group">
+                        <label for="pr-address">Адрес</label>
+                        <input type="text" id="pr-address" name="address">
+                    </div>
+                    <div class="form-group">
+                        <label for="pr-gender">Пол</label>
+                        <select id="pr-gender" name="gender">
+                            <option value="">Не выбрано</option>
+                            <option value="male">Мужской</option>
+                            <option value="female">Женский</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="pr-dob">Дата рождения</label>
+                        <input type="text" id="pr-dob" name="dob">
+                    </div>
+                </div>
+
+                <div class="profile-actions">
+                    <button type="button" class="save-btn">Сохранить</button>
+                </div>
+            </form>
+        </main>
+    </section>
+
+</div>
+
+<script src="main.js"></script>
+
+</body>
+</html>
